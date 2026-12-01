@@ -1,0 +1,7 @@
+{
+  "parameter_count": 20073473,
+  "baseline_train_accuracy_median": 0.81,
+  "baseline_train_loss_population_std": 0.139,
+  "augmented_evaluation_loss_mean": 0.611,
+  "augmented_last_five_evaluation_accuracy_mean": 0.7
+}

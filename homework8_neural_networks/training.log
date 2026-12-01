@@ -1,0 +1,29 @@
+Baseline epoch 01/10: train_loss=0.638546 train_acc=0.645000 eval_loss=0.601040 eval_acc=0.656716
+Baseline epoch 02/10: train_loss=0.544145 train_acc=0.717500 eval_loss=0.600297 eval_acc=0.651741
+Baseline epoch 03/10: train_loss=0.495522 train_acc=0.755000 eval_loss=0.640520 eval_acc=0.621891
+Baseline epoch 04/10: train_loss=0.433042 train_acc=0.791250 eval_loss=0.627438 eval_acc=0.691542
+Baseline epoch 05/10: train_loss=0.404787 train_acc=0.808750 eval_loss=0.629292 eval_acc=0.661692
+Baseline epoch 06/10: train_loss=0.395336 train_acc=0.807500 eval_loss=0.633214 eval_acc=0.711443
+Baseline epoch 07/10: train_loss=0.343683 train_acc=0.836250 eval_loss=0.689525 eval_acc=0.671642
+Baseline epoch 08/10: train_loss=0.280644 train_acc=0.885000 eval_loss=0.649726 eval_acc=0.721393
+Baseline epoch 09/10: train_loss=0.223614 train_acc=0.910000 eval_loss=0.711424 eval_acc=0.716418
+Baseline epoch 10/10: train_loss=0.158414 train_acc=0.938750 eval_loss=1.021187 eval_acc=0.636816
+Augmented epoch 01/10: train_loss=0.644409 train_acc=0.640000 eval_loss=0.628318 eval_acc=0.686567
+Augmented epoch 02/10: train_loss=0.586475 train_acc=0.678750 eval_loss=0.704752 eval_acc=0.676617
+Augmented epoch 03/10: train_loss=0.593969 train_acc=0.661250 eval_loss=0.581175 eval_acc=0.711443
+Augmented epoch 04/10: train_loss=0.546899 train_acc=0.715000 eval_loss=0.619378 eval_acc=0.681592
+Augmented epoch 05/10: train_loss=0.546928 train_acc=0.711250 eval_loss=0.617583 eval_acc=0.706468
+Augmented epoch 06/10: train_loss=0.520738 train_acc=0.727500 eval_loss=0.570881 eval_acc=0.706468
+Augmented epoch 07/10: train_loss=0.552809 train_acc=0.703750 eval_loss=0.571474 eval_acc=0.711443
+Augmented epoch 08/10: train_loss=0.531481 train_acc=0.725000 eval_loss=0.599471 eval_acc=0.696517
+Augmented epoch 09/10: train_loss=0.506052 train_acc=0.741250 eval_loss=0.661532 eval_acc=0.651741
+Augmented epoch 10/10: train_loss=0.491311 train_acc=0.767500 eval_loss=0.552966 eval_acc=0.741294
+
+FINAL ANSWERS
+{
+  "parameter_count": 20073473,
+  "baseline_train_accuracy_median": 0.81,
+  "baseline_train_loss_population_std": 0.139,
+  "augmented_evaluation_loss_mean": 0.611,
+  "augmented_last_five_evaluation_accuracy_mean": 0.7
+}
